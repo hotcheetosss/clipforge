@@ -1,0 +1,3 @@
+# Только для видеокарт NVIDIA: Whisper на GPU (start.bat ставит сам, если найдёт nvidia-smi)
+nvidia-cublas-cu12
+nvidia-cudnn-cu12==9.*

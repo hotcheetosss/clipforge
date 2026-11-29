@@ -485,6 +485,15 @@ if __name__ == "__main__":
             if open_browser:
                 webbrowser.open(url)
             sys.exit(0)
+    # double-click launcher with this computer's paths (not stored in git)
+    try:
+        from core import autostart
+        if sys.platform == "win32" and not (ROOT / "ClipForge.vbs").exists():
+            autostart.write_desktop_launcher()
+        if autostart.enabled():  # refresh paths if the folder or Python moved
+            autostart.set_enabled(True)
+    except Exception as e:
+        print("[launcher]", e)
     if sys.stdout is None:  # pythonw: no console -> log to file
         log = open(DATA / "clipforge.log", "a", encoding="utf-8", buffering=1)
         sys.stdout = sys.stderr = log
