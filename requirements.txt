@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+python-multipart
+yt-dlp
+faster-whisper
+anthropic
+requests
+imageio-ffmpeg
+opencv-python-headless
+numpy
+google-api-python-client
+google-auth-oauthlib
+playwright
+nvidia-cublas-cu12; sys_platform == "win32"
+nvidia-cudnn-cu12==9.*; sys_platform == "win32"
